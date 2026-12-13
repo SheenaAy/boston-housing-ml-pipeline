@@ -58,6 +58,11 @@ Pupil-Teacher Ratio ($\beta_2$): $-0.59$ ($-\$590$ per unit increase in class si
 
 $$\widehat{\text{MEDV}} = 7.28 + 5.52(\text{RM}) - 0.59(\text{PTRATIO})$$
 
+<img width="1406" height="830" alt="image" src="https://github.com/user-attachments/assets/f78d7798-6dd1-4da2-8020-2f4d662dfda0" />
+
+<img width="1982" height="844" alt="image" src="https://github.com/user-attachments/assets/5287d5a1-e10c-40e7-9dd0-40ec4c4bcc13" />
+
+
 🚀 Quickstart & Setup Guide
 1. Clone Repository
 git clone git@github.com:your-username/boston-housing-ml-pipeline.git
